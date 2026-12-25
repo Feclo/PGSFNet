@@ -1,0 +1,23 @@
+{
+  "model_name": "PGSFNet",
+  "encoder": "Metalens-E2E",
+  "image_size": 512,
+  "num_spectral_bands": 25,
+  "wavelength_range_nm": [
+    430,
+    670
+  ],
+  "sensor_distance_m": 0.001,
+  "sample_interval_m": 7e-07,
+  "camera_srf": "FLIR_BFS_U3_88S6C_C_RGB",
+  "feature_dim": 25,
+  "multistage_physics_loss": true,
+  "lambda_phys": 0.1,
+  "loss_weights": {
+    "srf": 1.0,
+    "psf": 1.0,
+    "meas": 1.0
+  },
+  "learning_rate_optics": 0.01,
+  "learning_rate_network": 0.001
+}
